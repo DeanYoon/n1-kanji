@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T03:26:11.792Z",
-  "count": 2610,
+  "generatedAt": "2026-11-30T02:23:23.382Z",
+  "count": 2655,
   "totalCount": 2699,
   "done": false,
   "failedWords": [],
@@ -20884,6 +20884,366 @@
       "sentenceJP": "浜辺を裸足でゆっくり歩いた。",
       "sentenceReading": "はまべをはだしでゆっくりあるいた。",
       "sentenceKR": "해변을 맨발로 천천히 걸었다."
+    },
+    {
+      "word": "はまる",
+      "reading": "はまる",
+      "meaningKR": "꼭 맞다",
+      "sentenceJP": "この靴は足にぴったりはまる。",
+      "sentenceReading": "このくつはあしにぴったりはまる。",
+      "sentenceKR": "이 신발은 발에 꼭 맞는다."
+    },
+    {
+      "word": "早める",
+      "reading": "はやめる",
+      "meaningKR": "앞당기다",
+      "sentenceJP": "出発時間を一時間早める。",
+      "sentenceReading": "しゅっぱつじかんをいちじかんはやめる。",
+      "sentenceKR": "출발 시간을 한 시간 앞당긴다."
+    },
+    {
+      "word": "腹立ち",
+      "reading": "はらだち",
+      "meaningKR": "분노",
+      "sentenceJP": "彼の態度に腹立ちを覚えた。",
+      "sentenceReading": "かれのたいどにはらだちをおぼえた。",
+      "sentenceKR": "그의 태도에 화가 났다."
+    },
+    {
+      "word": "原っぱ",
+      "reading": "はらっぱ",
+      "meaningKR": "빈 들판",
+      "sentenceJP": "子供たちが原っぱを駆け回る。",
+      "sentenceReading": "こどもたちがはらっぱをかけまわる。",
+      "sentenceKR": "아이들이 들판을 뛰어다닌다."
+    },
+    {
+      "word": "はらはら",
+      "reading": "はらはら",
+      "meaningKR": "조마조마하다",
+      "sentenceJP": "綱渡りを見てはらはらした。",
+      "sentenceReading": "つなわたりをみてはらはらした。",
+      "sentenceKR": "줄타기를 보며 조마조마했다."
+    },
+    {
+      "word": "ばらまく",
+      "reading": "ばらまく",
+      "meaningKR": "흩뿌리다",
+      "sentenceJP": "道にビラをばらまくな。",
+      "sentenceReading": "みちにびらをばらまくな。",
+      "sentenceKR": "길에 전단을 뿌리지 마라."
+    },
+    {
+      "word": "張り紙",
+      "reading": "はりがみ",
+      "meaningKR": "벽보",
+      "sentenceJP": "壁の張り紙を読んだ。",
+      "sentenceReading": "かべのはりがみをよんだ。",
+      "sentenceKR": "벽에 붙은 안내문을 읽었다."
+    },
+    {
+      "word": "遥か",
+      "reading": "はるか",
+      "meaningKR": "아득히 먼",
+      "sentenceJP": "遥か遠くに山が見える。",
+      "sentenceReading": "はるかとおくにやまがみえる。",
+      "sentenceKR": "아득히 멀리 산이 보인다."
+    },
+    {
+      "word": "破裂",
+      "reading": "はれつ",
+      "meaningKR": "파열",
+      "sentenceJP": "風船が突然破裂した。",
+      "sentenceReading": "ふうせんがとつぜんはれつした。",
+      "sentenceKR": "풍선이 갑자기 터졌다."
+    },
+    {
+      "word": "腫れる",
+      "reading": "はれる",
+      "meaningKR": "붓다",
+      "sentenceJP": "虫に刺されて腕が腫れた。",
+      "sentenceReading": "むしにさされてうでがはれた。",
+      "sentenceKR": "벌레에 물려 팔이 부었다."
+    },
+    {
+      "word": "繁栄",
+      "reading": "はんえい",
+      "meaningKR": "번영",
+      "sentenceJP": "港町は貿易で繁栄した。",
+      "sentenceReading": "みなとまちはぼうえきではんえいした。",
+      "sentenceKR": "항구 도시는 무역으로 번영했다."
+    },
+    {
+      "word": "版画",
+      "reading": "はんが",
+      "meaningKR": "판화",
+      "sentenceJP": "彼は版画を三枚制作した。",
+      "sentenceReading": "かれははんがをさんまいせいさくした。",
+      "sentenceKR": "그는 판화를 세 점 제작했다."
+    },
+    {
+      "word": "ハンガー",
+      "reading": "ハンガー",
+      "meaningKR": "옷걸이",
+      "sentenceJP": "コートをハンガーに掛ける。",
+      "sentenceReading": "こーとをはんがーにかける。",
+      "sentenceKR": "코트를 옷걸이에 건다."
+    },
+    {
+      "word": "反感",
+      "reading": "はんかん",
+      "meaningKR": "반감",
+      "sentenceJP": "彼の発言は反感を買った。",
+      "sentenceReading": "かれのはつげんははんかんをかった。",
+      "sentenceKR": "그의 발언은 반감을 샀다."
+    },
+    {
+      "word": "反響",
+      "reading": "はんきょう",
+      "meaningKR": "반향",
+      "sentenceJP": "新商品は大きな反響を呼んだ。",
+      "sentenceReading": "しんしょうひんはおおきなはんきょうをよんだ。",
+      "sentenceKR": "신상품은 큰 반향을 불러일으켰다."
+    },
+    {
+      "word": "パンク",
+      "reading": "パンク",
+      "meaningKR": "펑크, 파열; 펑크 록",
+      "sentenceJP": "自転車のタイヤがパンクした。",
+      "sentenceReading": "じてんしゃのたいやがぱんくした。",
+      "sentenceKR": "자전거 타이어가 펑크 났다."
+    },
+    {
+      "word": "反撃",
+      "reading": "はんげき",
+      "meaningKR": "반격",
+      "sentenceJP": "敵の攻撃にすぐ反撃した。",
+      "sentenceReading": "てきのこうげきにすぐはんげきした。",
+      "sentenceKR": "적의 공격에 즉시 반격했다."
+    },
+    {
+      "word": "判決",
+      "reading": "はんけつ",
+      "meaningKR": "판결",
+      "sentenceJP": "裁判所が無罪判決を下した。",
+      "sentenceReading": "さいばんしょがむざいはんけつをくだした。",
+      "sentenceKR": "법원이 무죄 판결을 내렸다."
+    },
+    {
+      "word": "反射",
+      "reading": "はんしゃ",
+      "meaningKR": "반사, 반향",
+      "sentenceJP": "鏡が光を強く反射する。",
+      "sentenceReading": "かがみがひかりをつよくはんしゃする。",
+      "sentenceKR": "거울이 빛을 강하게 반사한다."
+    },
+    {
+      "word": "繁盛",
+      "reading": "はんじょう",
+      "meaningKR": "번창, 성황",
+      "sentenceJP": "この店は観光客で繁盛している。",
+      "sentenceReading": "このみせはかんこうきゃくではんじょうしている。",
+      "sentenceKR": "이 가게는 관광객들로 성황을 이루고 있다."
+    },
+    {
+      "word": "繁殖",
+      "reading": "はんしょく",
+      "meaningKR": "번식, 증식",
+      "sentenceJP": "春になると虫が繁殖する。",
+      "sentenceReading": "はるになるとむしがはんしょくする。",
+      "sentenceKR": "봄이 되면 벌레가 번식한다."
+    },
+    {
+      "word": "反する",
+      "reading": "はんする",
+      "meaningKR": "어긋나다, 위배되다",
+      "sentenceJP": "その行為は法律に反する。",
+      "sentenceReading": "そのこういはほうりつにはんする。",
+      "sentenceKR": "그 행위는 법률에 위배된다."
+    },
+    {
+      "word": "判定",
+      "reading": "はんてい",
+      "meaningKR": "판정, 판단",
+      "sentenceJP": "審判が勝敗を判定する。",
+      "sentenceReading": "しんぱんがしょうはいをはんていする。",
+      "sentenceKR": "심판이 승패를 판정한다."
+    },
+    {
+      "word": "万人",
+      "reading": "ばんにん",
+      "meaningKR": "만인, 모든 사람",
+      "sentenceJP": "この薬は万人に効くわけではない。",
+      "sentenceReading": "このくすりはばんにんにきくわけではない。",
+      "sentenceKR": "이 약이 모든 사람에게 듣는 것은 아니다."
+    },
+    {
+      "word": "晩年",
+      "reading": "ばんねん",
+      "meaningKR": "만년, 생애의 마지막 시기",
+      "sentenceJP": "彼は晩年を京都で過ごした。",
+      "sentenceReading": "かれはばんねんをきょうとですごした。",
+      "sentenceKR": "그는 만년을 교토에서 보냈다."
+    },
+    {
+      "word": "反応",
+      "reading": "はんのう",
+      "meaningKR": "반응, 응답",
+      "sentenceJP": "呼びかけても反応がなかった。",
+      "sentenceReading": "よびかけてもはんのうがなかった。",
+      "sentenceKR": "불러도 반응이 없었다."
+    },
+    {
+      "word": "万能",
+      "reading": "ばんのう",
+      "meaningKR": "만능, 다용도",
+      "sentenceJP": "この薬は決して万能ではない。",
+      "sentenceReading": "このくすりはけっしてばんのうではない。",
+      "sentenceKR": "이 약은 결코 만능이 아니다."
+    },
+    {
+      "word": "半端",
+      "reading": "はんぱ",
+      "meaningKR": "어중간함, 불완전함",
+      "sentenceJP": "半端な気持ちでは続かない。",
+      "sentenceReading": "はんぱなきもちではつづかない。",
+      "sentenceKR": "어중간한 마음으로는 계속할 수 없다."
+    },
+    {
+      "word": "反発",
+      "reading": "はんぱつ",
+      "meaningKR": "반발, 반대",
+      "sentenceJP": "新制度に市民が反発した。",
+      "sentenceReading": "しんせいどにしみんがはんぱつした。",
+      "sentenceKR": "새 제도에 시민들이 반발했다."
+    },
+    {
+      "word": "反乱",
+      "reading": "はんらん",
+      "meaningKR": "반란, 봉기",
+      "sentenceJP": "民衆が政府に対して反乱を起こした。",
+      "sentenceReading": "みんしゅうがせいふにたいしてはんらんをおこした。",
+      "sentenceKR": "민중이 정부에 맞서 반란을 일으켰다."
+    },
+    {
+      "word": "氾濫",
+      "reading": "はんらん",
+      "meaningKR": "범람, 홍수",
+      "sentenceJP": "大雨で川が氾濫した。",
+      "sentenceReading": "おおあめでかわがはんらんした。",
+      "sentenceKR": "폭우로 강이 범람했다."
+    },
+    {
+      "word": "美",
+      "reading": "び",
+      "meaningKR": "아름다움, 미",
+      "sentenceJP": "彼女は自然の美を愛する。",
+      "sentenceReading": "かのじょはしぜんのびをあいする。",
+      "sentenceKR": "그녀는 자연의 아름다움을 사랑한다."
+    },
+    {
+      "word": "ひいては",
+      "reading": "ひいては",
+      "meaningKR": "더 나아가, 나아가서는",
+      "sentenceJP": "この改革は地域、ひいては国を変える。",
+      "sentenceReading": "このかいかくはちいき、ひいてはくにをかえる。",
+      "sentenceKR": "이 개혁은 지역, 더 나아가 나라를 바꾼다."
+    },
+    {
+      "word": "ビールス",
+      "reading": "ビールス",
+      "meaningKR": "바이러스",
+      "sentenceJP": "ビールスの感染拡大を防ぐ。",
+      "sentenceReading": "びーるすのかんせんかくだいをふせぐ。",
+      "sentenceKR": "바이러스의 감염 확산을 막는다."
+    },
+    {
+      "word": "控室",
+      "reading": "ひかえしつ",
+      "meaningKR": "대기실",
+      "sentenceJP": "出番まで控室で待った。",
+      "sentenceReading": "でばんまでひかえしつでまった。",
+      "sentenceKR": "차례가 올 때까지 대기실에서 기다렸다."
+    },
+    {
+      "word": "控える",
+      "reading": "ひかえる",
+      "meaningKR": "삼가다, 메모하다",
+      "sentenceJP": "甘い物を控えている。",
+      "sentenceReading": "あまいものをひかえている。",
+      "sentenceKR": "단것을 자제하고 있다."
+    },
+    {
+      "word": "悲観",
+      "reading": "ひかん",
+      "meaningKR": "비관, 실망",
+      "sentenceJP": "将来を悲観する必要はない。",
+      "sentenceReading": "しょうらいをひかんするひつようはない。",
+      "sentenceKR": "장래를 비관할 필요는 없다."
+    },
+    {
+      "word": "引き上げる",
+      "reading": "ひきあげる",
+      "meaningKR": "철수하다, 떠나다",
+      "sentenceJP": "選手たちは会場から引き上げた。",
+      "sentenceReading": "せんしゅたちはかいじょうからひきあげた。",
+      "sentenceKR": "선수들은 경기장에서 철수했다."
+    },
+    {
+      "word": "率いる",
+      "reading": "ひきいる",
+      "meaningKR": "이끌다, 지휘하다",
+      "sentenceJP": "彼は若いチームを率いて戦った。",
+      "sentenceReading": "かれはわかいちーむをひきいてたたかった。",
+      "sentenceKR": "그는 젊은 팀을 이끌고 싸웠다."
+    },
+    {
+      "word": "引き起こす",
+      "reading": "ひきおこす",
+      "meaningKR": "일으키다, 초래하다",
+      "sentenceJP": "不注意が重大な事故を引き起こした。",
+      "sentenceReading": "ふちゅういがじゅうだいなじこをひきおこした。",
+      "sentenceKR": "부주의가 중대한 사고를 일으켰다."
+    },
+    {
+      "word": "引下げる",
+      "reading": "ひきさげる",
+      "meaningKR": "낮추다, 인하하다",
+      "sentenceJP": "店は商品の価格を引き下げた。",
+      "sentenceReading": "みせはしょうひんのかかくをひきさげた。",
+      "sentenceKR": "가게는 상품 가격을 인하했다."
+    },
+    {
+      "word": "引きずる",
+      "reading": "ひきずる",
+      "meaningKR": "질질 끌다, 오래 끌다",
+      "sentenceJP": "過去の失敗をいつまでも引きずる。",
+      "sentenceReading": "かこのしっぱいをいつまでもひきずる。",
+      "sentenceKR": "과거의 실패를 언제까지나 마음에 담아 둔다."
+    },
+    {
+      "word": "引取る",
+      "reading": "ひきとる",
+      "meaningKR": "인수하다, 데려가다",
+      "sentenceJP": "保護した犬を家に引き取った。",
+      "sentenceReading": "ほごしたいぬをいえにひきとった。",
+      "sentenceKR": "보호한 개를 집으로 데려왔다."
+    },
+    {
+      "word": "否決",
+      "reading": "ひけつ",
+      "meaningKR": "부결",
+      "sentenceJP": "予算案は議会で否決された。",
+      "sentenceReading": "よさんあんはぎかいでひけつされた。",
+      "sentenceKR": "예산안은 의회에서 부결되었다."
+    },
+    {
+      "word": "日頃",
+      "reading": "ひごろ",
+      "meaningKR": "평소, 평상시",
+      "sentenceJP": "日頃から健康に気を配っている。",
+      "sentenceReading": "ひごろからけんこうにきをくばっている。",
+      "sentenceKR": "평소부터 건강에 신경 쓰고 있다."
     }
   ]
 }
