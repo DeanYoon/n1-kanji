@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T02:23:23.382Z",
-  "count": 2655,
+  "generatedAt": "2026-12-01T09:41:53.917Z",
+  "count": 2699,
   "totalCount": 2699,
-  "done": false,
+  "done": true,
   "failedWords": [],
   "words": [
     {
@@ -21244,6 +21244,358 @@
       "sentenceJP": "日頃から健康に気を配っている。",
       "sentenceReading": "ひごろからけんこうにきをくばっている。",
       "sentenceKR": "평소부터 건강에 신경 쓰고 있다."
+    },
+    {
+      "word": "久しい",
+      "reading": "ひさしい",
+      "meaningKR": "오래됨, 오래간만임",
+      "sentenceJP": "彼とは会わなくなって久しい。",
+      "sentenceReading": "かれとはあわなくなってひさしい。",
+      "sentenceKR": "그와 만나지 않은 지 오래됐다."
+    },
+    {
+      "word": "悲惨",
+      "reading": "ひさん",
+      "meaningKR": "비참함, 참혹함",
+      "sentenceJP": "悲惨な事故が町を襲った。",
+      "sentenceReading": "ひさんなじこがまちをおそった。",
+      "sentenceKR": "참혹한 사고가 마을을 덮쳤다."
+    },
+    {
+      "word": "ビジネス",
+      "reading": "ビジネス",
+      "meaningKR": "사업, 비즈니스",
+      "sentenceJP": "ビジネスで成功を収めた。",
+      "sentenceReading": "びじねすでせいこうをおさめた。",
+      "sentenceKR": "사업에서 성공을 거두었다."
+    },
+    {
+      "word": "比重",
+      "reading": "ひじゅう",
+      "meaningKR": "비중",
+      "sentenceJP": "水と油では比重が異なる。",
+      "sentenceReading": "みずとあぶらではひじゅうがことなる。",
+      "sentenceKR": "물과 기름은 비중이 다르다."
+    },
+    {
+      "word": "美術",
+      "reading": "びじゅつ",
+      "meaningKR": "미술",
+      "sentenceJP": "近代美術に興味がある。",
+      "sentenceReading": "きんだいびじゅつにきょうみがある。",
+      "sentenceKR": "근대 미술에 관심이 있다."
+    },
+    {
+      "word": "秘書",
+      "reading": "ひしょ",
+      "meaningKR": "비서",
+      "sentenceJP": "秘書が予定を調整した。",
+      "sentenceReading": "ひしょがよていをちょうせいした。",
+      "sentenceKR": "비서가 일정을 조정했다."
+    },
+    {
+      "word": "微笑",
+      "reading": "びしょう",
+      "meaningKR": "미소",
+      "sentenceJP": "彼女は静かな微笑を浮かべた。",
+      "sentenceReading": "かのじょはしずかなびしょうをうかべた。",
+      "sentenceKR": "그녀는 조용한 미소를 지었다."
+    },
+    {
+      "word": "歪む",
+      "reading": "ひずむ",
+      "meaningKR": "뒤틀리다, 왜곡되다",
+      "sentenceJP": "熱で金属が歪んでしまった。",
+      "sentenceReading": "ねつできんぞくがひずんでしまった。",
+      "sentenceKR": "열로 인해 금속이 뒤틀리고 말았다."
+    },
+    {
+      "word": "密か",
+      "reading": "ひそか",
+      "meaningKR": "은밀함, 남몰래",
+      "sentenceJP": "彼は密かに計画を進めた。",
+      "sentenceReading": "かれはひそかにけいかくをすすめた。",
+      "sentenceKR": "그는 남몰래 계획을 추진했다."
+    },
+    {
+      "word": "浸す",
+      "reading": "ひたす",
+      "meaningKR": "담그다, 적시다",
+      "sentenceJP": "布を水に浸してください。",
+      "sentenceReading": "ぬのをみずにひたしてください。",
+      "sentenceKR": "천을 물에 담가 주세요."
+    },
+    {
+      "word": "ひたすら",
+      "reading": "ひたすら",
+      "meaningKR": "한결같이, 오로지",
+      "sentenceJP": "彼はひたすら走り続けた。",
+      "sentenceReading": "かれはひたすらはしりつづけた。",
+      "sentenceKR": "그는 오로지 계속 달렸다."
+    },
+    {
+      "word": "左利き",
+      "reading": "ひだりきき",
+      "meaningKR": "왼손잡이",
+      "sentenceJP": "彼は左利きの投手だ。",
+      "sentenceReading": "かれはひだりききのとうしゅだ。",
+      "sentenceKR": "그는 왼손잡이 투수다."
+    },
+    {
+      "word": "引っ掻く",
+      "reading": "ひっかく",
+      "meaningKR": "할퀴다, 긁다",
+      "sentenceJP": "猫に腕を引っ掻かれた。",
+      "sentenceReading": "ねこにうでをひっかかれた。",
+      "sentenceKR": "고양이에게 팔을 할퀴었다."
+    },
+    {
+      "word": "必修",
+      "reading": "ひっしゅう",
+      "meaningKR": "필수, 필수 과목",
+      "sentenceJP": "英語は一年生の必修科目だ。",
+      "sentenceReading": "えいごはいちねんせいのひっしゅうかもくだ。",
+      "sentenceKR": "영어는 1학년 필수 과목이다."
+    },
+    {
+      "word": "びっしょり",
+      "reading": "びっしょり",
+      "meaningKR": "흠뻑, 흠뻑 젖은 상태",
+      "sentenceJP": "雨で服がびっしょり濡れた。",
+      "sentenceReading": "あめでふくがびっしょりぬれた。",
+      "sentenceKR": "비 때문에 옷이 흠뻑 젖었다."
+    },
+    {
+      "word": "必然",
+      "reading": "ひつぜん",
+      "meaningKR": "필연",
+      "sentenceJP": "この結果は必然だった。",
+      "sentenceReading": "このけっかはひつぜんだった。",
+      "sentenceKR": "이 결과는 필연적이었다."
+    },
+    {
+      "word": "匹敵",
+      "reading": "ひってき",
+      "meaningKR": "필적함",
+      "sentenceJP": "彼の技術は専門家に匹敵する。",
+      "sentenceReading": "かれのぎじゅつはせんもんかにひってきする。",
+      "sentenceKR": "그의 기술은 전문가에 필적한다."
+    },
+    {
+      "word": "一息",
+      "reading": "ひといき",
+      "meaningKR": "한숨 돌림",
+      "sentenceJP": "ここで一息つきましょう。",
+      "sentenceReading": "ここでひといきつきましょう。",
+      "sentenceKR": "여기서 잠깐 한숨 돌립시다."
+    },
+    {
+      "word": "人影",
+      "reading": "ひとかげ",
+      "meaningKR": "사람의 모습",
+      "sentenceJP": "路地に人影が見えた。",
+      "sentenceReading": "ろじにひとかげがみえた。",
+      "sentenceKR": "골목에서 사람의 모습이 보였다."
+    },
+    {
+      "word": "人柄",
+      "reading": "ひとがら",
+      "meaningKR": "인품",
+      "sentenceJP": "温かな人柄にひかれた。",
+      "sentenceReading": "あたたかなひとがらにひかれた。",
+      "sentenceKR": "따뜻한 인품에 끌렸다."
+    },
+    {
+      "word": "人気",
+      "reading": "ひとけ",
+      "meaningKR": "인기척",
+      "sentenceJP": "夜の校舎には人気がない。",
+      "sentenceReading": "よるのこうしゃにはひとけがない。",
+      "sentenceKR": "밤의 교사에는 인기척이 없다."
+    },
+    {
+      "word": "一頃",
+      "reading": "ひところ",
+      "meaningKR": "한때",
+      "sentenceJP": "一頃は毎日通っていた。",
+      "sentenceReading": "ひところはまいにちかよっていた。",
+      "sentenceKR": "한때는 매일 다녔다."
+    },
+    {
+      "word": "人質",
+      "reading": "ひとじち",
+      "meaningKR": "인질",
+      "sentenceJP": "犯人は店員を人質にした。",
+      "sentenceReading": "はんにんはてんいんをひとじちにした。",
+      "sentenceKR": "범인은 점원을 인질로 삼았다."
+    },
+    {
+      "word": "一筋",
+      "reading": "ひとすじ",
+      "meaningKR": "한길로, 오로지",
+      "sentenceJP": "彼は研究一筋に生きた。",
+      "sentenceReading": "かれはけんきゅうひとすじにいきた。",
+      "sentenceKR": "그는 연구 한길로 살았다."
+    },
+    {
+      "word": "人目",
+      "reading": "ひとめ",
+      "meaningKR": "남의 눈",
+      "sentenceJP": "人目を避けて裏口に回った。",
+      "sentenceReading": "ひとめをさけてうらぐちにまわった。",
+      "sentenceKR": "남의 눈을 피해 뒷문으로 돌아갔다."
+    },
+    {
+      "word": "日取り",
+      "reading": "ひどり",
+      "meaningKR": "날짜, 일정",
+      "sentenceJP": "式の日取りが決まった。",
+      "sentenceReading": "しきのひどりがきまった。",
+      "sentenceKR": "행사 날짜가 정해졌다."
+    },
+    {
+      "word": "雛",
+      "reading": "ひな",
+      "meaningKR": "새끼 새, 병아리",
+      "sentenceJP": "巣の中で雛が鳴いている。",
+      "sentenceReading": "すのなかでひながないている。",
+      "sentenceKR": "둥지 안에서 새끼 새가 울고 있다."
+    },
+    {
+      "word": "雛祭",
+      "reading": "ひなまつり",
+      "meaningKR": "히나마쓰리",
+      "sentenceJP": "雛祭りに人形を飾った。",
+      "sentenceReading": "ひなまつりににんぎょうをかざった。",
+      "sentenceKR": "히나마쓰리에 인형을 장식했다."
+    },
+    {
+      "word": "日向",
+      "reading": "ひなた",
+      "meaningKR": "양지",
+      "sentenceJP": "猫が日向で眠っている。",
+      "sentenceReading": "ねこがひなたでねむっている。",
+      "sentenceKR": "고양이가 양지에서 자고 있다."
+    },
+    {
+      "word": "非難",
+      "reading": "ひなん",
+      "meaningKR": "비난",
+      "sentenceJP": "彼の発言に非難が集中した。",
+      "sentenceReading": "かれのはつげんにひなんがしゅうちゅうした。",
+      "sentenceKR": "그의 발언에 비난이 집중되었다."
+    },
+    {
+      "word": "避難",
+      "reading": "ひなん",
+      "meaningKR": "피난",
+      "sentenceJP": "地震の後、学校へ避難した。",
+      "sentenceReading": "じしんのあと、がっこうへひなんした。",
+      "sentenceKR": "지진 후 학교로 피난했다."
+    },
+    {
+      "word": "日の丸",
+      "reading": "ひのまる",
+      "meaningKR": "일장기",
+      "sentenceJP": "校庭に日の丸が揚がった。",
+      "sentenceReading": "こうていにひのまるがあがった。",
+      "sentenceKR": "교정에 일장기가 올라갔다."
+    },
+    {
+      "word": "火花",
+      "reading": "ひばな",
+      "meaningKR": "불꽃",
+      "sentenceJP": "焚き火から火花が飛び散った。",
+      "sentenceReading": "たきびからひばながとびちった。",
+      "sentenceKR": "모닥불에서 불꽃이 튀었다."
+    },
+    {
+      "word": "ひび (かべの～)",
+      "reading": "ひび (かべの～)",
+      "meaningKR": "금, 균열",
+      "sentenceJP": "壁に大きなひびが入った。",
+      "sentenceReading": "かべにおおきなひびがはいった。",
+      "sentenceKR": "벽에 큰 금이 갔다."
+    },
+    {
+      "word": "悲鳴",
+      "reading": "ひめい",
+      "meaningKR": "비명",
+      "sentenceJP": "暗闇から悲鳴が聞こえた。",
+      "sentenceReading": "くらやみからひめいがきこえた。",
+      "sentenceKR": "어둠 속에서 비명이 들렸다."
+    },
+    {
+      "word": "冷やかす",
+      "reading": "ひやかす",
+      "meaningKR": "놀리다, 야유하다",
+      "sentenceJP": "友人を冷やかすのはやめて。",
+      "sentenceReading": "ゆうじんをひやかすのはやめて。",
+      "sentenceKR": "친구를 놀리는 건 그만해."
+    },
+    {
+      "word": "日焼け",
+      "reading": "ひやけ",
+      "meaningKR": "햇볕에 탐",
+      "sentenceJP": "海で日焼けして背中が痛い。",
+      "sentenceReading": "うみでひやけしてせなかがいたい。",
+      "sentenceKR": "바다에서 햇볕에 타서 등이 아프다."
+    },
+    {
+      "word": "標語",
+      "reading": "ひょうご",
+      "meaningKR": "표어, 슬로건",
+      "sentenceJP": "安全第一を標語に掲げる。",
+      "sentenceReading": "あんぜんだいいちをひょうごにかかげる。",
+      "sentenceKR": "안전 제일을 표어로 내걸다."
+    },
+    {
+      "word": "描写",
+      "reading": "びょうしゃ",
+      "meaningKR": "묘사",
+      "sentenceJP": "情景の描写が実に鮮やかだ。",
+      "sentenceReading": "じょうけいのびょうしゃがじつにあざやかだ。",
+      "sentenceKR": "정경 묘사가 참으로 생생하다."
+    },
+    {
+      "word": "ひょっと",
+      "reading": "ひょっと",
+      "meaningKR": "혹시, 어쩌면",
+      "sentenceJP": "ひょっとすると彼も来るかも。",
+      "sentenceReading": "ひょっとするとかれもくるかも。",
+      "sentenceKR": "어쩌면 그도 올지 모른다."
+    },
+    {
+      "word": "びら",
+      "reading": "びら",
+      "meaningKR": "전단지",
+      "sentenceJP": "駅前でびらを配っている。",
+      "sentenceReading": "えきまえでびらをくばっている。",
+      "sentenceKR": "역 앞에서 전단지를 나눠 주고 있다."
+    },
+    {
+      "word": "平たい",
+      "reading": "ひらたい",
+      "meaningKR": "평평하다",
+      "sentenceJP": "平たい石を川へ投げた。",
+      "sentenceReading": "ひらたいいしをかわへなげた。",
+      "sentenceKR": "평평한 돌을 강에 던졌다."
+    },
+    {
+      "word": "びり",
+      "reading": "びり",
+      "meaningKR": "꼴찌",
+      "sentenceJP": "今回の試験ではびりだった。",
+      "sentenceReading": "こんかいのしけんではびりだった。",
+      "sentenceKR": "이번 시험에서는 꼴찌였다."
+    },
+    {
+      "word": "比率",
+      "reading": "ひりつ",
+      "meaningKR": "비율",
+      "sentenceJP": "男女の比率を調べる。",
+      "sentenceReading": "だんじょのひりつをしらべる。",
+      "sentenceKR": "남녀 비율을 조사한다."
     }
   ]
 }
